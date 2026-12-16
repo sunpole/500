@@ -12,7 +12,7 @@ codex/audit-500-td-game
 
 ## 1. Ограничения аудита
 
-- Работа велась только в локальной папке `C:\!CODE_CLUB\new 2026\500_td_game`.
+- Работа велась только в локальной папке `C:\!CODE_CLUB\2026\500_td_game`.
 - Вложенная папка `500_td_game/500_td_game` не использовалась.
 - Прямые изменения в `main` не выполнялись.
 - Исправления кода намеренно не делались: этот PR содержит только отчёт.
@@ -53,7 +53,7 @@ rg -n "enemyData|towerData|waveData" .
 rg -n "\bgrid\b|\btowers\b|\bmoney\b|placingTowerCell|findPath|bbulletSpeed|upgradeTower\(|sellTower\(|console\.log|getNextTowerType|getPrevTowerType" js index.html package.json vite.config.js docs
 npm install
 npm run build
-Start-Process -FilePath 'npm.cmd' -ArgumentList 'run','dev','--','--host','127.0.0.1','--port','5173' -WorkingDirectory 'C:\!CODE_CLUB\new 2026\500_td_game' -WindowStyle Hidden
+Start-Process -FilePath 'npm.cmd' -ArgumentList 'run','dev','--','--host','127.0.0.1','--port','5173' -WorkingDirectory 'C:\!CODE_CLUB\2026\500_td_game' -WindowStyle Hidden
 ```
 
 Также проект был открыт через локальный адрес:
